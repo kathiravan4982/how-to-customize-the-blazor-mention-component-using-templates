@@ -22,6 +22,3 @@ From the command line:
 ```
 dotnet run
 ```
-
-## Database dependency
-This sample does not use LocalDB, SQL Server, Entity Framework, or any other database. Weather data on the Fetch data page is read from the static file `wwwroot/sample-data/weather.json`. The Mention sample binds templates and a commented remote `SfDataManager` URL; no external service is required to load the page.
